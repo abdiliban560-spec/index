@@ -1,0 +1,230 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Voting System</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    * {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  background: #ffffff;
+  width: 360px;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+input, select, button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+input:focus, select:focus {
+  outline: none;
+  border-color: #667eea;
+}
+
+button {
+  margin-top: 12px;
+  background: #667eea;
+  color: white;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #5a67d8;
+}
+
+#message {
+  text-align: center;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+.hint-box {
+  margin-top: 6px;
+  padding: 8px;
+  font-size: 13px;
+  background-color: #eef2ff;
+  color: #333;
+  border-left: 4px solid #667eea;
+  border-radius: 4px;
+  display: none;
+}
+
+.results {
+  margin-top: 20px;
+  background: #f7f7f7;
+  padding: 15px;
+  border-radius: 8px;
+}
+
+.results h3 {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h2>Voting System</h2>
+
+    <input 
+      type="text" 
+      id="username" 
+      placeholder="Enter your name"
+    >
+
+    <div id="nameHint" class="hint-box"></div>
+
+    <select id="candidate">
+      <option value="">-- Select Candidate --</option>
+      <option value="hasan">Hasan Sheekh</option>
+      <option value="farmaajo">Farmaajo</option>
+      <option value="dani">Dani</option>
+    </select>
+    <select id="candate">
+      <option value="">-- Select year --</option>
+      <option value="year">50</option>
+      <option value="year">40</option>
+      <option value="year">30</option>
+      <option value="year">20</option>
+    </select>
+    <select id="connector">
+      <option value="">-- Select Gender --</option>
+      <option value="male">Male</option>
+      <option value="female">Female</option>
+    </select>
+
+
+    <button id="voteBtn">Vote</button>
+
+    <p id="message"></p>
+
+    <div class="results">
+      <h3>Results</h3>
+      <p>Hasan Sheekh: <span id="hasan">0</span></p>
+      <p>Farmaajo: <span id="farmaajo">0</span></p>
+      <p>Dani: <span id="dani">0</span></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html> -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>Voting System</title>
+
+<style>
+*{
+  box-sizing:border-box;
+  font-family:Arial;
+}
+
+body{
+  background: linear-gradient(135deg,#667eea,#764ba2);
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.container{
+  background:white;
+  width:360px;
+  padding:25px;
+  border-radius:12px;
+  box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+
+h2{
+  text-align:center;
+}
+
+input,button{
+  width:100%;
+  padding:10px;
+  margin-top:10px;
+  border-radius:6px;
+  border:1px solid #ccc;
+}
+
+button{
+  background:#667eea;
+  color:white;
+  border:none;
+  cursor:pointer;
+}
+
+button:hover{
+  background:#5a67d8;
+}
+
+#message{
+  margin-top:10px;
+  text-align:center;
+  font-weight:bold;
+}
+
+.results{
+  margin-top:20px;
+  background:#f3f3f3;
+  padding:10px;
+  border-radius:8px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+  <h2>Voting System</h2>
+
+  <input type="text" id="username" placeholder="Enter your name (6-8 letters)">
+  <input type="text" id="candidate" placeholder="Candidate (hasan/farmaajo/dani)">
+  <input type="number" id="age" placeholder="Enter age">
+  <input type="text" id="gender" placeholder="Gender (male/female)">
+
+  <button id="voteBtn">Vote</button>
+
+  <p id="message"></p>
+
+  <div class="results">
+    <h3>Results</h3>
+    <p>Hasan Sheekh: <span id="hasan">0</span></p>
+    <p>Farmaajo: <span id="farmaajo">0</span></p>
+    <p>Dani: <span id="dani">0</span></p>
+  </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
